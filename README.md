@@ -10,4 +10,4 @@ Repositório para conteúdos de Linux do PET/ADS
 ## Guias de Estudo
 
 1. Guia Linux - Reúne todas as informações dos materiais de forma prática
-2. Guia Instalação da Máquina Virtual - Tutorial de instalação da MV e do Ubuntu para poder praticar os comandos Linux
+2. Guia Instalação da Máquina Virtual - Tutorial de instalação da VirtualBox e do Ubuntu para poder praticar os comandos Linux
